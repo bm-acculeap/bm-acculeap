@@ -127,8 +127,7 @@ I work on **internal risk and analytics platforms** — the services, data paths
 <h3>📬 Internal</h3>
 <p>
 <a href="mailto:brian.mote@acculeap-analytics.com">Work email</a><br/>
-GitHub: <code>@bm-acculeap</code><br/>
-<span title="Replace with your team channel if you prefer">Team chat: your usual Risk BI channel</span>
+GitHub: <code>@bm-acculeap</code>
 </p>
 </td>
 </tr>
