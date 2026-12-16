@@ -1,4 +1,4 @@
-<!-- GitHub Profile README — bm-acculeap -->
+<!-- Internal GitHub profile — bm-acculeap (Acculeap / Risk BI) -->
 
 <div align="center">
 
@@ -10,49 +10,57 @@
 
 <br/><br/>
 
-### Hi there, I'm **Brian M.** 👋
+### **Brian M.** · Engineering
 
-[![GitHub followers](https://img.shields.io/github/followers/bm-acculeap?style=for-the-badge&logo=github&label=Followers&color=21262d&logoColor=white)](https://github.com/bm-acculeap?tab=followers)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
-[![Email](https://img.shields.io/badge/Email-Reach_out-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:brian.mote@acculeap-analytics.com)
+[![Org](https://img.shields.io/badge/Acculeap_Analytics-Internal-1f6feb?style=for-the-badge)](https://github.com/bm-acculeap)
+[![Focus](https://img.shields.io/badge/Risk_BI-Platforms-21262d?style=for-the-badge)](https://github.com/bm-acculeap)
+[![GitHub](https://img.shields.io/badge/@bm--acculeap-Org_identity-30363d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bm-acculeap)
 
 </div>
 
 ---
 
-## Section 1 · Intro
+## 1 · Role on the team
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-I build **reliable systems** at the intersection of software engineering, data platforms, and quantitative risk. I care about clear architecture, observable pipelines, and tools that teams can trust in production.
+I work on **internal risk and analytics platforms** — the services, data paths, and deployment tooling our delivery teams run in client environments. This profile is mainly for **colleagues**: who I am, what I touch, and where to route questions.
 
-- 🔭 Exploring infra, APIs, and analytics engineering  
-- 🌱 Always sharpening TypeScript, Python, and cloud-native ops  
-- 💬 Ask me about **IFRS 9**, stress testing, or platform design  
-- ⚡ Fun fact: I like diagrams that actually match the code  
+| | |
+|:---|:---|
+| **Function** | Platform & application engineering |
+| **Domains** | IFRS 9, stress testing, shared infra |
+| **Default stance** | Prefer explicit contracts, observable runs, and docs that match prod |
+
+**Good reasons to ping me**
+
+- NestJS / FastAPI services, compute broker, or engine integration  
+- K8s overlays, deploy repos, licensing, or environment-specific seeds  
+- “Who knows this repo?” for Risk BI monorepo areas  
 
 </td>
 <td width="50%" valign="top">
 
 <div align="center">
 
-**Profile pulse** — live SVG accents in the banner above.
-
-<br/>
-
 ```text
-   ┌─────────────────────────────┐
-   │  Status: Building in public │
-   │  Stack:  TS · Py · K8s · SQL │
-   │  Focus:  Risk & data products │
-   └─────────────────────────────┘
+┌──────────────────────────────────┐
+│  Team:     Risk BI / Engineering │
+│  Account:  @bm-acculeap (GitHub) │
+│  Email:    brian.mote@acculeap…  │
+│  Mode:     Internal delivery     │
+└──────────────────────────────────┘
 ```
 
 <br/>
 
-![GitHub User Stats](https://github-readme-stats.vercel.app/api?username=bm-acculeap&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=a371f7&text_color=e6edf3)
+**Working agreement**
+
+- PRs: small, linked to ticket/spec when one exists  
+- Incidents: context + logs + tenant/env in the first message  
+- Design: happy to whiteboard; bring constraints (SLA, data residency) early  
 
 </div>
 
@@ -62,15 +70,16 @@ I build **reliable systems** at the intersection of software engineering, data p
 
 ---
 
-## Section 2 · Craft & toolkit
+## 2 · Systems & stack (where I spend time)
 
 <div align="center">
 
-| Role | What I optimize for |
+| Area | Typical repos / layers |
 |:---:|:---|
-| **Engineering** | Maintainable services, strong contracts, sane CI |
-| **Data** | Lineage, reproducibility, fast feedback loops |
-| **Delivery** | Security, licensing, and ops that scale with tenants |
+| **IFRS 9** | API (NestJS), FastAPI engine, Prisma/data, institution packs |
+| **Stress testing** | App services, RBAC/spec work, docs under product trees |
+| **Infrastructure** | Terraform envs, K8s overlays, monitoring, RabbitMQ, deploy bundles |
+| **Tooling** | CI patterns, license issuer, CLI/ops scripts |
 
 </div>
 
@@ -78,50 +87,48 @@ I build **reliable systems** at the intersection of software engineering, data p
 
 <div align="center">
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![Terraform](https://img.shields.io/badge/Terraform-844FBA?style=for-the-badge&logo=terraform&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
+*Stacks we run day to day — not a résumé, a map for handoffs.*
+
+<br/><br/>
+
+![TypeScript](https://img.shields.io/badge/TypeScript-Services-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-Engines-3776AB?style=flat-square&logo=python&logoColor=white)
+![NestJS](https://img.shields.io/badge/NestJS-API-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Compute-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-Data-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-Deploy-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![Terraform](https://img.shields.io/badge/Terraform-Envs-844FBA?style=flat-square&logo=terraform&logoColor=white)
 
 </div>
 
 <br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/bm-acculeap/bm-acculeap/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/bm-acculeap/bm-acculeap/output/github-contribution-grid-snake.svg">
-  <img alt="Contribution snake animation" src="https://raw.githubusercontent.com/bm-acculeap/bm-acculeap/output/github-contribution-grid-snake.svg">
-</picture>
-
-> Optional: enable the contribution snake with a [GitHub Action](https://github.com/Platane/snk) — placeholder paths above until you add the workflow.
+<!-- Optional internal flair after Actions run:
+![Activity](output/github-contribution-grid-snake-dark.svg)
+-->
 
 ---
 
-## Section 3 · Connect & what's next
+## 3 · Routing & current focus
 
 <div align="center">
 
 <table>
 <tr>
 <td align="center" width="33%">
-<h3>📌 Now</h3>
-<p>Shipping data & risk platforms with strong<br/>governance and developer experience.</p>
+<h3>🔁 Now</h3>
+<p>Delivery uplift on Risk BI products:<br/>reliable releases, tenant overlays,<br/>engine/API alignment.</p>
 </td>
 <td align="center" width="33%">
-<h3>🤝 Open to</h3>
-<p>Collaboration on analytics infra,<br/>regulatory tech, and OSS tooling.</p>
+<h3>🧭 Ask me first</h3>
+<p>Cross-cutting platform changes,<br/>deploy/infra conventions,<br/>IFRS 9 pipeline behavior.</p>
 </td>
 <td align="center" width="33%">
-<h3>📫 Contact</h3>
+<h3>📬 Internal</h3>
 <p>
-<a href="mailto:brian.mote@acculeap-analytics.com">Email</a> ·
-<a href="https://github.com/bm-acculeap">GitHub</a>
+<a href="mailto:brian.mote@acculeap-analytics.com">Work email</a><br/>
+GitHub: <code>@bm-acculeap</code><br/>
+<span title="Replace with your team channel if you prefer">Team chat: your usual Risk BI channel</span>
 </p>
 </td>
 </tr>
@@ -129,10 +136,6 @@ I build **reliable systems** at the intersection of software engineering, data p
 
 <br/>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=bm-acculeap&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=e6edf3)
-
-<br/><br/>
-
-<sup>Built with Markdown, shields, and a custom animated SVG in <code>assets/header-wave.svg</code> — edit freely.</sup>
+<sup>Profile README lives in <a href="https://github.com/bm-acculeap/bm-acculeap">bm-acculeap/bm-acculeap</a> · banner: <code>assets/header-wave.svg</code></sup>
 
 </div>
