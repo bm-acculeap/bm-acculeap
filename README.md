@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/hero.svg" width="100%" alt=""/>
+<img src="https://raw.githubusercontent.com/bm-acculeap/bm-acculeap/master/assets/hero-banner.svg?v=3" width="100%" alt="B.M"/>
 
 <br/>
 
