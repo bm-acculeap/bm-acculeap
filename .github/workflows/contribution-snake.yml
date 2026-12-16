@@ -15,7 +15,7 @@ jobs:
       - uses: Platane/snk@v3
         with:
           github_user_name: bm-acculeap
-          github_user_email: brian.mote@acculeap-analytics.com
+          github_user_email: bm-acculeap@users.noreply.github.com
           outputs: |
             output/github-contribution-grid-snake.svg
             output/github-contribution-grid-snake-dark.svg?palette=github-dark
