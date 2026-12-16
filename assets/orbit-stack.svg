@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 280" width="560" height="280" role="img" aria-label="Stack orbit">
+  <defs>
+    <linearGradient id="hub" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+    <filter id="gl">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="560" height="280" rx="14" fill="#0d1117" stroke="#21262d" stroke-width="1"/>
+  <text x="280" y="36" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="11" letter-spacing="0.22em">02 · STACK</text>
+
+  <ellipse cx="280" cy="150" rx="200" ry="72" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="4 8" opacity="0.6"/>
+  <ellipse cx="280" cy="150" rx="155" ry="56" fill="none" stroke="#58a6ff" stroke-width="1" stroke-opacity="0.35">
+    <animate attributeName="stroke-opacity" values="0.2;0.55;0.2" dur="5s" repeatCount="indefinite"/>
+  </ellipse>
+
+  <circle cx="280" cy="150" r="36" fill="#161b22" stroke="url(#hub)" stroke-width="2" filter="url(#gl)"/>
+  <circle cx="280" cy="150" r="8" fill="#e6edf3">
+    <animate attributeName="r" values="6;9;6" dur="3s" repeatCount="indefinite"/>
+  </circle>
+
+  <g font-family="ui-monospace,monospace" font-size="11" font-weight="600">
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#3178C6" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#79c0ff">TS</text>
+      <animateTransform attributeName="transform" type="rotate" from="0 280 150" to="360 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#3776AB" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#79c0ff">Py</text>
+      <animateTransform attributeName="transform" type="rotate" from="51.4 280 150" to="411.4 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#E0234E" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#ffa8c5">Nest</text>
+      <animateTransform attributeName="transform" type="rotate" from="102.8 280 150" to="462.8 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#009688" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#6ee7d7">API</text>
+      <animateTransform attributeName="transform" type="rotate" from="154.2 280 150" to="514.2 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#4169E1" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#a5b4fc">PG</text>
+      <animateTransform attributeName="transform" type="rotate" from="205.6 280 150" to="565.6 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#326CE5" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#93c5fd">K8s</text>
+      <animateTransform attributeName="transform" type="rotate" from="257 280 150" to="617 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+    <g>
+      <circle cx="280" cy="58" r="22" fill="#161b22" stroke="#844FBA" stroke-width="1.5"/>
+      <text x="280" y="62" text-anchor="middle" fill="#d8b4fe">TF</text>
+      <animateTransform attributeName="transform" type="rotate" from="308.4 280 150" to="668.4 280 150" dur="20s" repeatCount="indefinite"/>
+    </g>
+  </g>
+
+  <path fill="none" stroke="#58a6ff" stroke-width="1" stroke-opacity="0.25" d="M 80 230 Q 280 200 480 230">
+    <animate attributeName="d"
+      values="M 80 230 Q 280 200 480 230;M 80 235 Q 280 255 480 235;M 80 230 Q 280 200 480 230"
+      dur="6s" repeatCount="indefinite"/>
+  </path>
+</svg>

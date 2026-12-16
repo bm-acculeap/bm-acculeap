@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220" role="img" aria-label="Animated avatar halo">
+  <defs>
+    <linearGradient id="r1" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#58a6ff"/>
+      <stop offset="100%" stop-color="#a371f7"/>
+    </linearGradient>
+    <linearGradient id="r2" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#3fb950"/>
+      <stop offset="100%" stop-color="#f778ba"/>
+    </linearGradient>
+    <filter id="g" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="110" cy="110" r="98" fill="none" stroke="#21262d" stroke-width="1"/>
+  <circle cx="110" cy="110" r="88" fill="none" stroke="url(#r1)" stroke-width="2.5" stroke-dasharray="40 120" stroke-linecap="round" filter="url(#g)">
+    <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="10s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="110" cy="110" r="76" fill="none" stroke="url(#r2)" stroke-width="1.5" stroke-dasharray="8 22" stroke-linecap="round" opacity="0.85">
+    <animateTransform attributeName="transform" type="rotate" from="360 110 110" to="0 110 110" dur="16s" repeatCount="indefinite"/>
+  </circle>
+  <circle cx="110" cy="110" r="64" fill="none" stroke="#58a6ff" stroke-width="1" stroke-dasharray="120 200" opacity="0.5">
+    <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="22s" repeatCount="indefinite"/>
+  </circle>
+  <g>
+    <circle cx="110" cy="22" r="3" fill="#58a6ff" filter="url(#g)">
+      <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="198" cy="110" r="2.5" fill="#a371f7" filter="url(#g)">
+      <animateTransform attributeName="transform" type="rotate" from="0 110 110" to="360 110 110" dur="10s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="110" cy="198" r="2" fill="#3fb950" filter="url(#g)">
+      <animateTransform attributeName="transform" type="rotate" from="180 110 110" to="540 110 110" dur="16s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <circle cx="110" cy="110" r="80" fill="#0d1117"/>
+</svg>
