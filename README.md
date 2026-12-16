@@ -10,8 +10,8 @@
 
 ### Brian M.
 
-[![Acculeap](https://img.shields.io/badge/Acculeap-internal-1f6feb?style=for-the-badge)](https://github.com/bm-acculeap)
-[![Risk BI](https://img.shields.io/badge/Risk_BI-engineering-21262d?style=for-the-badge)](https://github.com/bm-acculeap)
+[![Internal](https://img.shields.io/badge/profile-internal-1f6feb?style=for-the-badge)](https://github.com/bm-acculeap)
+[![GitHub](https://img.shields.io/badge/@bm--acculeap-30363d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/bm-acculeap)
 
 </div>
 
@@ -21,8 +21,8 @@
 
 | | |
 |:---|:---|
-| **Team** | Risk BI |
-| **Work** | Platforms · IFRS 9 · infra |
+| **Focus** | Engineering |
+| **Scope** | Services · data · infra |
 
 ---
 
@@ -46,8 +46,6 @@
 
 <div align="center">
 
-| Now | Ask me | |
-|:---:|:---:|:---|
-| Risk BI delivery | Platform · deploy · IFRS 9 | [email](mailto:brian.mote@acculeap-analytics.com) · `@bm-acculeap` |
+[email](mailto:brian.mote@acculeap-analytics.com) · `@bm-acculeap`
 
 </div>
