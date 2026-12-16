@@ -30,6 +30,6 @@
 
 <br/>
 
-<img src="assets/contact-wave.svg" width="92%" alt=""/>
+<img src="https://raw.githubusercontent.com/bm-acculeap/bm-acculeap/master/assets/contact-github.svg?v=2" width="92%" alt=""/>
 
 </div>
