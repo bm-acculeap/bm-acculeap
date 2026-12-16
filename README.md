@@ -6,7 +6,7 @@
 
 <img src="assets/halo.svg" width="200" alt="" style="margin-bottom: -168px;"/>
 
-<img src="https://avatars.githubusercontent.com/u/330740002?v=4" width="156" height="156" alt="Brian M." style="border-radius: 50%; border: 4px solid #0d1117; background: #0d1117;"/>
+<img src="https://avatars.githubusercontent.com/u/330740002?v=4" width="156" height="156" alt="B.M" style="border-radius: 50%; border: 4px solid #0d1117; background: #0d1117;"/>
 
 <br/><br/>
 

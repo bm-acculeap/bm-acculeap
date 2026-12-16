@@ -85,7 +85,7 @@
     <animateTransform attributeName="transform" type="translate" values="0,0;1400,0;0,0" dur="18s" repeatCount="indefinite"/>
   </line>
 
-  <text x="600" y="128" text-anchor="middle" fill="url(#title)" font-family="ui-sans-serif,system-ui,sans-serif" font-size="42" font-weight="700" letter-spacing="0.04em">Brian M.</text>
+  <text x="600" y="128" text-anchor="middle" fill="url(#title)" font-family="ui-sans-serif,system-ui,sans-serif" font-size="42" font-weight="700" letter-spacing="0.04em">B.M</text>
   <text x="600" y="162" text-anchor="middle" fill="#8b949e" font-family="ui-sans-serif,system-ui,sans-serif" font-size="14" letter-spacing="0.28em">INTERNAL · ENGINEERING</text>
 
   <rect x="450" y="278" width="300" height="2" rx="1" fill="#21262d">
